@@ -1,0 +1,9 @@
+{
+  "name": "electrical",
+  "private": true,
+  "description": "An interactive electrical engineering course with live simulations",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}
